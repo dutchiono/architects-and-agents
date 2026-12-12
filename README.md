@@ -15,11 +15,11 @@ The six migrated overviews below do not include every guide from the original re
 
 | Domain | Canonical document | Original repository |
 | --- | --- | --- |
-| Billing | [Billing architecture](consolidated/billing-system-architect.md) | [billing-system-architect](https://github.com/dutchiono/billing-system-architect) |
-| Customer success | [Customer experience](consolidated/customer-experience-system-architect.md) | [customer-experience-system-architect](https://github.com/dutchiono/customer-experience-system-architect) |
-| Human resources | [HR systems](consolidated/hr-system-architect.md) | [hr-system-architect](https://github.com/dutchiono/hr-system-architect) |
-| API gateways | [API gateway](consolidated/api-gateway-architect.md) | [api-gateway-architect](https://github.com/dutchiono/api-gateway-architect) |
-| Data architecture | [Database](consolidated/database-architect.md) | [database-architect](https://github.com/dutchiono/database-architect) |
-| Observability | [Monitoring](consolidated/monitoring-architect.md) | [monitoring-architect](https://github.com/dutchiono/monitoring-architect) |
+| Billing | [Billing architecture](consolidated/billing-system-architect.md) | `dutchiono/billing-system-architect@e98e6ae89c20087e1236eaec3e4748311b819737` |
+| Customer success | [Customer experience](consolidated/customer-experience-system-architect.md) | `dutchiono/customer-experience-system-architect@637d3fe6bf477e152143c3a4a62921def5b64d32` |
+| Human resources | [HR systems](consolidated/hr-system-architect.md) | `dutchiono/hr-system-architect@cdc4059bbacef642f810512080c7d2bf8a9b4a7d` |
+| API gateways | [API gateway](consolidated/api-gateway-architect.md) | `dutchiono/api-gateway-architect@2453235cf95dcd49fcfc03b5fd758845f53b1516` |
+| Data architecture | [Database](consolidated/database-architect.md) | `dutchiono/database-architect@0f32b801aafb8818e757ec09d02ce171cc94a046` |
+| Observability | [Monitoring](consolidated/monitoring-architect.md) | `dutchiono/monitoring-architect@1f1a7da2568eba2394310c47b4e0cd84ad4d6ac2` |
 
 Keep additions scoped to decisions or procedures someone can reuse. Don’t add new repos for reference-only notes or present sample benchmarks as measured production results.

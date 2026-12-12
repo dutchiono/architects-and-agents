@@ -1,6 +1,6 @@
 # hr-system-architect: archived source document in the consolidated architecture library
 
-Source: https://github.com/dutchiono/hr-system-architect/blob/main/README.md
+Source: `dutchiono/hr-system-architect@cdc4059bbacef642f810512080c7d2bf8a9b4a7d:README.md`
 Original README retained below, including links and diagrams. Migrated 2026-11-14; this copy does not establish executable implementation or production readiness.
 
 ---
@@ -140,28 +140,9 @@ graph TB
 - Kafka 3.0+
 ```
 
-### Installation
-```bash
-# Clone repository
-git clone https://github.com/dutchiono/hr-system-architect.git
-cd hr-system-architect
+### Historical installation example
 
-# Install dependencies
-npm install
-
-# Configure environment
-cp .env.example .env
-# Edit .env with database credentials and API keys
-
-# Run database migrations
-npm run migrate
-
-# Seed initial data
-npm run seed
-
-# Start development server
-npm run dev
-```
+The original repository contained architecture notes, not an installable service. The example is preserved in the original README snapshot identified above.
 
 ### Configuration
 ```typescript

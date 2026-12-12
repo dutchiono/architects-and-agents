@@ -1,6 +1,6 @@
 # monitoring-architect: source reference in consolidated architecture library
 
-Source: https://github.com/dutchiono/monitoring-architect/blob/main/README.md
+Source: `dutchiono/monitoring-architect@1f1a7da2568eba2394310c47b4e0cd84ad4d6ac2:README.md`
 Migrated 2026-11-14. This preserves source design documentation; documented functionality is not proof of running software.
 
 ---
@@ -357,8 +357,8 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 ## Support
 
 - Documentation: [https://monitoring-architect.example.com/docs](https://monitoring-architect.example.com/docs)
-- Issues: [GitHub Issues](https://github.com/dutchiono/monitoring-architect/issues)
-- Discussions: [GitHub Discussions](https://github.com/dutchiono/monitoring-architect/discussions)
+- Issues: `dutchiono/monitoring-architect@1f1a7da2568eba2394310c47b4e0cd84ad4d6ac2` (former issues)
+- Discussions: `dutchiono/monitoring-architect@1f1a7da2568eba2394310c47b4e0cd84ad4d6ac2` (former discussions)
 
 ## License
 

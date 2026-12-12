@@ -1,6 +1,6 @@
 # customer-experience-system-architect: archived source document in the consolidated architecture library
 
-Source: https://github.com/dutchiono/customer-experience-system-architect/blob/main/README.md
+Source: `dutchiono/customer-experience-system-architect@637d3fe6bf477e152143c3a4a62921def5b64d32:README.md`
 Original README retained below, including links and diagrams. Migrated 2026-11-14; this copy does not establish executable implementation or production readiness.
 
 ---

@@ -1,6 +1,6 @@
 # billing-system-architect: archived source document in the consolidated architecture library
 
-Source: https://github.com/dutchiono/billing-system-architect/blob/main/README.md
+Source: `dutchiono/billing-system-architect@e98e6ae89c20087e1236eaec3e4748311b819737:README.md`
 Original README retained below, including links and diagrams. Migrated 2026-11-14; this copy does not establish executable implementation or production readiness.
 
 ---

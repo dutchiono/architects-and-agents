@@ -1,6 +1,6 @@
 # api-gateway-architect: source reference in consolidated architecture library
 
-Source: https://github.com/dutchiono/api-gateway-architect/blob/main/README.md
+Source: `dutchiono/api-gateway-architect@2453235cf95dcd49fcfc03b5fd758845f53b1516:README.md`
 Migrated 2026-11-14. This preserves source design documentation; documented functionality is not proof of running software.
 
 ---
