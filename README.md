@@ -6,6 +6,13 @@ Start with the [consolidation guide](CONSOLIDATION.md) for useful operating note
 
 ## Reference material
 
+### Integrated designs
+
+- [Content management design](consolidated/content-integrated-system.md)
+- [Community and feedback design](consolidated/community-integrated-system.md)
+
+These are reference designs, not separately maintained runtimes.
+
 - [Finance](finance-system-architect/README.md)
 - [Support](support-system-architect/README.md)
 - [Sales](sales-system-architect/README.md)
