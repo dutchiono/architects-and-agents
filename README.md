@@ -1,32 +1,17 @@
 # Architects and Agents
 
-This repository contains consolidated architecture documentation for all system architects and agents.
+One reference library for Dutch Iono’s architecture notes. This is not a collection of deployed products. Code, configuration, and runbooks for running systems belong with the project they operate.
 
-## Contents
+Start with the [consolidation guide](CONSOLIDATION.md) for useful operating notes, pinned source links, and the exact archive review list.
 
-This repository serves as a centralized location for the following architect documentation:
+## Reference material
 
-- **finance-system-architect** - Financial system architecture and documentation
-- **support-system-architect** - Support system architecture and documentation
-- **sales-system-architect** - Sales system architecture and documentation
-- **marketing-system-architect** - Marketing system architecture and documentation
+- [Finance](finance-system-architect/README.md)
+- [Support](support-system-architect/README.md)
+- [Sales](sales-system-architect/README.md)
+- [Marketing](marketing-system-architect/README.md)
 
-## Purpose
-
-By consolidating these architect repositories into a single location, we:
-
-- Improve discoverability of architecture documentation
-- Maintain a single source of truth for system design patterns
-- Enable easier cross-system architecture review and collaboration
-- Reduce repository sprawl and maintenance overhead
-
-## Organization
-
-Each architect's documentation is maintained in its own subdirectory, preserving the original structure and history from the individual repositories.
-
-## Consolidated architecture library — canonical sources (2026-11-14)
-
-The following formerly separate documentation repositories now have preserved canonical copies here. Original repositories have been marked as superseded **for architecture documentation**, but remain available for historical commits and any additional artifacts pending dependency review. These are architecture documents, not independently verified deployed products.
+The six migrated overviews below do not include every guide from the original repositories. See the consolidation guide for source versions and dependency checks.
 
 | Domain | Canonical document | Original repository |
 | --- | --- | --- |
@@ -37,4 +22,4 @@ The following formerly separate documentation repositories now have preserved ca
 | Data architecture | [Database](consolidated/database-architect.md) | [database-architect](https://github.com/dutchiono/database-architect) |
 | Observability | [Monitoring](consolidated/monitoring-architect.md) | [monitoring-architect](https://github.com/dutchiono/monitoring-architect) |
 
-Future edits to these reference architectures should target this library. Do not archive originals until source trees, inbound references and dependent workflows are checked.
+Keep additions scoped to decisions or procedures someone can reuse. Don’t add new repos for reference-only notes or present sample benchmarks as measured production results.
