@@ -1,6 +1,6 @@
 # database-architect: source reference in consolidated architecture library
 
-Source: https://github.com/dutchiono/database-architect/blob/main/README.md
+Source: `dutchiono/database-architect@0f32b801aafb8818e757ec09d02ce171cc94a046:README.md`
 Migrated 2026-11-14. This preserves source design documentation; documented functionality is not proof of running software.
 
 ---
