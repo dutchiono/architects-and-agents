@@ -4,6 +4,10 @@ One reference library for Dutch Iono’s architecture notes. This is not a colle
 
 Start with the [consolidation guide](CONSOLIDATION.md) for useful operating notes, pinned source links, and the exact archive review list.
 
+## Historical records
+
+The [history index](history/README.md) preserves dated portfolio and documentation records. These are not current deployment or automation instructions.
+
 ## Reference material
 
 ### Integrated designs
